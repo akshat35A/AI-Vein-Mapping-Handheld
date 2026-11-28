@@ -1,0 +1,1 @@
+Synthetic target tests: python -m unittest discover -s tests. Evaluate mask overlap, latency and lighting sensitivity. No clinical validation or trained weights.
